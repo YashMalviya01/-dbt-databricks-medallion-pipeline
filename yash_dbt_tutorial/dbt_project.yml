@@ -31,16 +31,18 @@ clean-targets:         # directories to be removed by `dbt clean`
 # files using the `{{ config(...) }}` macro.
 models:
   yash_dbt_tutorial:
-    # Config indicated by + and applies to all files under models/example/
     bronze:
       +materialized: table
-      schema: bronze
+      +schema: bronze
+
     silver:
       +materialized: table
-      schema: silver
+      +schema: silver
+
     gold:
       +materialized: table
-      schema: gold   
-  seeds:
-    yash_dbt_tutorial:
-      +schema: bronze
+      +schema: gold
+
+seeds:
+  yash_dbt_tutorial:
+    +schema: bronze
