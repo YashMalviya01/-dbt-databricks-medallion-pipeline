@@ -8,3 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Sensitive dbt credentials
+profiles.yml
+.env
+.env.*
