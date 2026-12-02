@@ -3,7 +3,7 @@ snapshots:
     relation: ref('source_golditems')
     config:
       schema: gold
-      database: dbt_tutorial_dev
+      database: '{{target.catalog}}'
       unique_key: id
       strategy: timestamp
       updated_at: update_date
